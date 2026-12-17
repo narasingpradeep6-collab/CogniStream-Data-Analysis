@@ -1,0 +1,15 @@
+# Data Processing
+polars
+
+# Environment Configuration
+python-dotenv
+
+# API Development
+fastapi
+uvicorn[standard]
+
+# Data Validation
+pydantic
+
+# Testing
+pytest
